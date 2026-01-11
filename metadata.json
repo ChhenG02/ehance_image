@@ -1,0 +1,7 @@
+{
+  "name": "LuminaImage Enhancer",
+  "description": "A high-performance web application for real-time image enhancement using advanced processing techniques like contrast adjustment, sharpening, and histogram equalization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
